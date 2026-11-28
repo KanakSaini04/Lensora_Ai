@@ -1,0 +1,49 @@
+﻿--------- beginning of system
+11-28 21:53:46.535   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.535   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.535   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.536   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.539   773  2327 W ProcessStats: Tracking association SourceState{ad85ea com.google.android.gms/10155 BFgs #4658} whose proc state 4 is better than process ProcessState{cd22ff1 com.google.android.adservices.api/10201 pkg=com.google.android.adservices.api} proc state 14 (18 skipped)
+11-28 21:53:46.541   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.541   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.541   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.542   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:53:46.544   773   988 D BackgroundInstallControlService: Package event received: 0
+--------- beginning of main
+11-28 21:53:46.605 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 2ms
+11-28 21:53:46.735  1186  1327 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+11-28 21:53:46.735  1186  1327 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+11-28 21:53:47.111 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:53:47.618 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:53:47.697   773  2107 W ActivityTaskManager: callingPackage for (uid=2000, pid=13477) has no WPC
+11-28 21:53:47.703   773  2107 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:53:47.703   773  2107 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:53:47.709   773  2107 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3ad95312 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-28 21:53:47.717   773  2107 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity display-area-from-current-params=null display-area-for-record=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:53:47.717   773  2107 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity t-1} display-area-from-current-params=null display-area-for-record=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:53:47.717   773  2107 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{cd7673b #20 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 not entering desktop mode, skipping
+11-28 21:53:47.718   773  2107 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{cd7673b #20 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:53:47.718   773  2107 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{cd7673b #20 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 not entering desktop mode, skipping
+11-28 21:53:47.718   773  2107 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{cd7673b #20 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{84370933 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:53:47.721   612   892 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+11-28 21:53:47.722   773  2107 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.lensora.ai/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=3
+11-28 21:53:47.725 11858 11918 D KeyguardService: setOccluded(false)
+11-28 21:53:47.725 11858 11918 D KeyguardViewMediator: setOccluded(false)
+11-28 21:53:47.725 11858 11858 D KeyguardViewMediator: handleSetOccluded(false)
+11-28 21:53:47.726 11858 11879 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity}, wasVisible=true, displayId=0, pipDisplayLayoutState#displayId=0
+11-28 21:53:47.726 11858 11858 D KeyguardViewMediator: KeyguardViewMediator queue processing message: SET_OCCLUDED
+11-28 21:53:48.125 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:53:48.632 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms

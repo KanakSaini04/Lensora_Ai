@@ -1,0 +1,134 @@
+﻿Applications Memory Usage (in Kilobytes):
+Uptime: 7940637 Realtime: 7940637
+
+** MEMINFO in pid 13564 [com.lensora.ai] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    16887    16808       56       48    17652    30980    23165     3650
+  Dalvik Heap     8044     7980       44      102     8556    10558     5279     5279
+ Dalvik Other    10687     4672        8       10    16940                           
+        Stack     1568     1564        4        0     1576                           
+       Ashmem      586       32        0        0     1320                           
+    Other dev       32       20        4        0      292                           
+     .so mmap     5929      324     1564       15    36640                           
+    .jar mmap     7719        0     1948        0    41244                           
+    .apk mmap    39302        0    38884        0    40140                           
+    .ttf mmap     1052        0      664        0     1508                           
+    .dex mmap       22        0        0        0      864                           
+    .oat mmap      285        0       88        0     1660                           
+    .art mmap     9306     7600     1112     1549    21872                           
+   Other mmap     3250        4       76        0     7224                           
+      Unknown      749      648       96       17     1144                           
+        TOTAL   107159    39652    44548     1741   198632    41538    28444     8929
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    16692                          30428
+         Native Heap:    16808                          17652
+                Code:    43660                         134252
+               Stack:     1564                           1576
+            Graphics:        0                              0
+       Private Other:     5476
+              System:    22959
+             Unknown:                                   14724
+ 
+           TOTAL PSS:   107159            TOTAL RSS:   198632       TOTAL SWAP PSS:     1741
+ 
+ Objects
+               Views:       11         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       21        AssetManagers:        0
+       Local Binders:       28        Proxy Binders:       65
+       Parcel memory:       10         Parcel count:       40
+    Death Recipients:        2             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+   Bitmap (malloced):       14                            122
+    Other (malloced):      471                             43
+ Other (nonmalloced):       95                             69
+ 
+ SQL
+         MEMORY_USED:      246
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            114     5    40     7  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             28     1    14     2  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb (3)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+              6            58             9  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb
+ 
+Applications Memory Usage (in Kilobytes):
+Uptime: 7966975 Realtime: 7966975
+
+** MEMINFO in pid 13564 [com.lensora.ai] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    11431    11268      144     6794    12156    35524    23574     7610
+  Dalvik Heap     8119     5680     2372     1219     8724    10326     5163     5163
+ Dalvik Other    10003     2860     1456      422    15936                           
+        Stack      976      928       48      676      984                           
+       Ashmem        3        0        0        0       52                           
+    Other dev       16        4        4        0      276                           
+     .so mmap     3012      180      664      168    30908                           
+    .jar mmap     4390        0     1080        0    31000                           
+    .apk mmap    13957        0    13812        0    14296                           
+    .ttf mmap      108        0       28        0      232                           
+    .dex mmap       95        0        0        0      980                           
+    .oat mmap       57        0        0        0     1132                           
+    .art mmap     5309     3616      700     5458    18340                           
+   Other mmap     3190       76       36        0     7072                           
+      Unknown      656      444      204      187     1048                           
+        TOTAL    76246    25056    20548    14924   143136    45850    28737    12773
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:     9996                          27064
+         Native Heap:    11268                          12156
+                Code:    15948                          90076
+               Stack:      928                            984
+            Graphics:        0                              0
+       Private Other:     7464
+              System:    30642
+             Unknown:                                   12856
+ 
+           TOTAL PSS:    76246            TOTAL RSS:   143136       TOTAL SWAP PSS:    14924
+ 
+ Objects
+               Views:       11         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       21        AssetManagers:        0
+       Local Binders:       56        Proxy Binders:       72
+       Parcel memory:       11         Parcel count:       46
+    Death Recipients:        1             WebViews:        0
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      466                             43
+ Other (nonmalloced):      126                             84
+   Bitmap (malloced):       16                            318
+ 
+ SQL
+         MEMORY_USED:      246
+  PAGECACHE_OVERFLOW:       75          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            114     5    45     7  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             28     1    17     2  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb (3)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+              6            66             9  /data/user/0/com.lensora.ai/no_backup/androidx.work.workdb
+ 

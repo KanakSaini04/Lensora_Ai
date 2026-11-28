@@ -1,0 +1,13 @@
+﻿
+11-28 19:14:28.455 19072 29181 I CameraController: L0 Still Capture HAL Result Proof: Mode=Deep Sky, ExpTimeNs=1000000000 (1000.00 ms), ISO=3200, 
+AeMode=0, AfMode=0, EdgeMode=2, ControlMode=1, SceneMode=1
+11-28 19:14:30.893 19072 29181 I CameraController: L0 Still Capture HAL Result Proof: Mode=Pro Macro, ExpTimeNs=10000000 (10.00 ms), ISO=104, 
+AeMode=3, AfMode=0, EdgeMode=2, ControlMode=1, SceneMode=1
+11-28 19:14:33.361 19072 29181 I CameraController: L0 Still Capture HAL Result Proof: Mode=Document, ExpTimeNs=10000000 (10.00 ms), ISO=103, 
+AeMode=3, AfMode=4, EdgeMode=2, ControlMode=1, SceneMode=1
+11-28 19:17:28.787 19072 29181 I CameraController: L0 Still Capture HAL Result Proof: Mode=Astro, ExpTimeNs=1000000000 (1000.00 ms), ISO=3200, 
+AeMode=0, AfMode=0, EdgeMode=2, ControlMode=1, SceneMode=1
+11-28 19:17:31.085 19072 29181 I CameraController: L0 Still Capture HAL Result Proof: Mode=Night Vision, ExpTimeNs=10000000 (10.00 ms), ISO=103, 
+AeMode=3, AfMode=4, EdgeMode=2, ControlMode=2, SceneMode=5
+
+

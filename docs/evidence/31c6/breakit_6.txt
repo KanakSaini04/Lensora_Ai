@@ -1,0 +1,142 @@
+﻿--------- beginning of main
+11-28 21:51:27.066   660  9081 D Camera2ClientBase: Camera 1: Shutting down
+11-28 21:51:27.338   660 11394 I CameraService: Stop camera streaming for com.lensora.ai (PID 11353, UID 10227)
+11-28 21:51:27.341   660  9081 I CameraLatencyHistogram: ProcessCaptureRequest latency histogram (43062) samples:
+11-28 21:51:27.341   660  9081 I CameraLatencyHistogram:        40     80    120    160    200    240    280    320    360    inf (max ms)
+11-28 21:51:27.341   660  9081 I CameraLatencyHistogram:      0.06   0.21   99.69   0.01   0.01   0.00   0.00   0.00   0.00   0.02 (%)
+11-28 21:51:27.365   612   612 I SurfaceFlinger: Display 4619827259835644672 policy changed
+11-28 21:51:27.365   612   612 I SurfaceFlinger: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]} idleScreenConfig=nullptr}
+11-28 21:51:27.365   612   612 I SurfaceFlinger: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, inf Hz]} idleScreenConfig=nullptr}
+11-28 21:51:27.365   612   612 I SurfaceFlinger: 0 mode changes were performed under the previous policy
+11-28 21:51:27.365   612   612 D SurfaceFlinger: setDesiredMode 4619827259835644672 {mode={fps=60.00 Hz, modePtr={id=0, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+11-28 21:51:27.409   660  9081 I CameraProviderManager: Camera device device@1.1/internal/1 torch status is now AVAILABLE_OFF
+11-28 21:51:27.409   660  9081 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=1
+11-28 21:51:27.409   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.409   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.409   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.411   551   591 I StreamBufferCacheManager: ~StreamBufferCacheManager: Destroying stream buffer cache manager.
+11-28 21:51:27.411   551 11400 I StreamBufferCacheManager: WorkloadThreadLoop: Exiting stream buffer cache manager workload thread.
+11-28 21:51:27.415   660  9081 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (43062) samples:
+11-28 21:51:27.415   660  9081 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+11-28 21:51:27.415   660  9081 I CameraLatencyHistogram:      99.89   0.08   0.02   0.01   0.00   0.00   0.00   0.00   0.00   0.00 (%)
+11-28 21:51:27.418   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.418   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.418   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.418   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.418   660  9081 I CameraService: disconnect: Disconnected client for camera 1 for PID 11353
+11-28 21:51:27.432   660  9081 I CameraService: CameraService::connect call (PID 11353 "com.lensora.ai", camera ID 10) and Camera API version 2
+11-28 21:51:27.436   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.436   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.436   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.437   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:27.481 11353 11353 I CameraController: Switched camera lens facing to: BACK (Camera ID 10)
+11-28 21:51:27.498 11353 13387 D LensoraDebug: Configuring universal CaptureRequest.Builder for mode: VIDEO
+11-28 21:51:27.505 11353 13387 D LensoraDebug: Applied safe FPS range: [2, 30]
+11-28 21:51:27.505   622 13388 W libprocessgroup: A JoinCgroup action in the SystemMemoryProcess profile is used for controller memory in the cgroup v2 hierarchy and will be ignored
+11-28 21:51:27.510   660  9081 W cameraserver: createConfiguredSurface: Camera 10: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+11-28 21:51:27.520   622   622 D camera.provider.ranchu: CameraDeviceSession:configureStreams:176 cfg={ .streams.size=2, .operationMode=0, .cfg.sessionParams.size()=64,  .streamConfigCounter=1, .multiResolutionInputImage=false }
+11-28 21:51:27.520   622   622 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=0, .streamType=0, .width=320, .height=240, .format=IMPLEMENTATION_DEFINED, .usage=0x100, .dataSpace={ .low=0x0, .s=0, .t=0, .r=0 }, .rotation=0, .physicalCameraId='', .bufferSize=0, .groupId=-1, .dynamicRangeProfile=0x1 }
+11-28 21:51:27.520   622   622 D camera.provider.ranchu: CameraDeviceSession:configureStreams:199 stream={ .id=1, .streamType=0, .width=320, .height=240, .format=BLOB, .usage=0x3, .dataSpace={ .low=0x0, .s=2, .t=3, .r=1 }, .rotation=0, .physicalCameraId='', .bufferSize=322568, .groupId=-1, .dynamicRangeProfile=0x1 }
+11-28 21:51:27.867 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 2ms
+11-28 21:51:27.868   660 13390 I CameraService: Start camera streaming for com.lensora.ai (PID 11353, UID 10227)
+11-28 21:51:27.886 11353 11368 I HWUI    : Davey! duration=809ms; Flags=0, FrameTimelineVsyncId=749096, IntendedVsync=7366240780684, Vsync=7366657447334, InputEventId=-1046798227, HandleInputStart=7366672095300, AnimationStart=7366672121500, PerformTraversalsStart=7366672158900, DrawStart=7366672260600, FrameDeadline=7366257447350, FrameStartTime=7366671280200, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=7366679167400, SyncStart=7366686950500, IssueDrawCommandsStart=7366687091600, SwapBuffers=7367033610200, FrameCompleted=7367058470000, DequeueBufferDuration=31700, QueueBufferDuration=306200, GpuCompleted=7367058470000, SwapBuffersCompleted=7367045253800, DisplayPresentTime=0, CommandSubmissionCompleted=7367033610200, 
+11-28 21:51:27.894   612   612 I SurfaceFlinger: Display 4619827259835644672 policy changed
+11-28 21:51:27.894   612   612 I SurfaceFlinger: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, inf Hz]} idleScreenConfig=nullptr}
+11-28 21:51:27.894   612   612 I SurfaceFlinger: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]} idleScreenConfig=nullptr}
+11-28 21:51:27.894   612   612 I SurfaceFlinger: 0 mode changes were performed under the previous policy
+11-28 21:51:27.894   612   612 D SurfaceFlinger: setDesiredMode 4619827259835644672 {mode={fps=60.00 Hz, modePtr={id=0, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+11-28 21:51:27.958   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.082   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.152   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.216   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.277   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.340   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.395 11353 11402 D SceneClassifier: AI Director Analysis: box=RectF(0.0, 0.0, 0.99553573, 0.99553573), hint=Γ£¿ Perfect Composition, label=Γ£¿ AI: Portrait, source=HEURISTIC_ENGINE in 1ms
+11-28 21:51:28.404   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.465   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.528   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.592   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.650   660  9081 D Camera2ClientBase: Camera 10: Shutting down
+11-28 21:51:28.653   622 13388 W camera.provider.ranchu: AFStateMachine:operator():43 unexpected mode=3
+11-28 21:51:28.675   660 13390 I CameraService: Stop camera streaming for com.lensora.ai (PID 11353, UID 10227)
+11-28 21:51:28.675   660  9081 I CameraLatencyHistogram: ProcessCaptureRequest latency histogram (15) samples:
+11-28 21:51:28.675   660  9081 I CameraLatencyHistogram:        40     80    120    160    200    240    280    320    360    inf (max ms)
+11-28 21:51:28.675   660  9081 I CameraLatencyHistogram:      86.67   13.33   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00 (%)
+11-28 21:51:28.707   660  9081 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (15) samples:
+11-28 21:51:28.708   660  9081 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+11-28 21:51:28.708   660  9081 I CameraLatencyHistogram:      53.33   6.67   6.67   20.00   0.00   0.00   0.00   6.67   0.00   6.67 (%)
+11-28 21:51:28.710   612   612 I SurfaceFlinger: Display 4619827259835644672 policy changed
+11-28 21:51:28.710   612   612 I SurfaceFlinger: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]} idleScreenConfig=nullptr}
+11-28 21:51:28.710   612   612 I SurfaceFlinger: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, inf Hz]} idleScreenConfig=nullptr}
+11-28 21:51:28.710   612   612 I SurfaceFlinger: 0 mode changes were performed under the previous policy
+11-28 21:51:28.710   612   612 D SurfaceFlinger: setDesiredMode 4619827259835644672 {mode={fps=60.00 Hz, modePtr={id=0, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+11-28 21:51:28.712   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.712   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.712   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.713   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.713   660  9081 I CameraService: disconnect: Disconnected client for camera 10 for PID 11353
+11-28 21:51:28.721 11353 13394 W MessageQueue: Handler (android.os.Handler) {bb0fc26} sending message to a Handler on a dead thread
+11-28 21:51:28.721 11353 13394 W MessageQueue: java.lang.IllegalStateException: Handler (android.os.Handler) {bb0fc26} sending message to a Handler on a dead thread
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.MessageQueue.logDeadThread(MessageQueue.java:1452)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1465)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1539)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:829)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:771)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:741)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.os.Handler.post(Handler.java:461)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.hardware.camera2.impl.CameraDeviceImpl$CameraHandlerExecutor.execute(CameraDeviceImpl.java:2853)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.hardware.camera2.impl.CameraDeviceImpl$ClientStateCallback.onClosed(CameraDeviceImpl.java:348)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at android.hardware.camera2.impl.CameraDeviceImpl$7.run(CameraDeviceImpl.java:301)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1154)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:652)
+11-28 21:51:28.721 11353 13394 W MessageQueue: 	at java.lang.Thread.run(Thread.java:1563)
+11-28 21:51:28.733   660  9081 I CameraService: CameraService::connect call (PID 11353 "com.lensora.ai", camera ID 1) and Camera API version 2
+11-28 21:51:28.734   660  9081 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=0
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.735   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:51:28.736   551   591 W EmulatedCameraDeviceInfo: InitializeControlDefaults: No available post RAW boost! Setting default!
+11-28 21:51:28.755   551  4498 E EmulatedRequestProcessor: onEvent: unexpected event received type: 33
+11-28 21:51:28.755   551  4498 E EmulatedRequestProcessor: onEvent: unexpected event received type: 33
+11-28 21:51:28.755   551  4498 E EmulatedRequestProcessor: onEvent: unexpected event received type: 33
+11-28 21:51:28.755   551   591 W EmulatedCameraDeviceInfo: InitializeControlDefaults: No available post RAW boost! Setting default!
+11-28 21:51:28.755   551   591 W EmulatedCameraDeviceInfo: InitializeControlDefaults: No available post RAW boost! Setting default!
+11-28 21:51:28.755   551   591 W EmulatedCameraDeviceInfo: InitializeControlDefaults: No available post RAW boost! Setting default!
+11-28 21:51:28.756   660  9081 I CameraProviderManager: Camera device device@1.1/internal/1 torch status is now NOT_AVAILABLE
+11-28 21:51:28.756   660  9081 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=0
+11-28 21:51:28.758   551   591 I GCH_CameraDeviceSession: Initialize: measure buffer allocation time: 0 
+11-28 21:51:28.763   551   591 I GCH_CameraDeviceSession: Create: Created a device session for camera 1 with 2 physical cameras: 4 5 
+11-28 21:51:28.763   551 13407 I GCH_CameraDevice: Pinning memory config is set to 0 shared libraries.
+11-28 21:51:28.767   551   591 W libbinder.ServiceManagerCppClient: Failed to get isDeclared for android.hardware.thermal.IThermal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-28 21:51:28.767   551   591 W GCH_AidlCameraDeviceSession: Thermal AIDL service is not declared
+11-28 21:51:28.767   551   591 E GCH_AidlCameraDeviceSession: RegisterThermalChangedCallback: thermal was not initialized.
+11-28 21:51:28.767   551   591 W GCH_CameraDeviceSession: SetSessionCallback: Registering thermal callback failed: No such device(-19)
+11-28 21:51:28.774 11353 11353 I CameraController: Switched camera lens facing to: FRONT (Camera ID 1)
+11-28 21:51:28.777 11353 13403 D LensoraDebug: Configuring universal CaptureRequest.Builder for mode: VIDEO
+11-28 21:51:28.777 11353 13403 D LensoraDebug: Applied safe FPS range: [7, 30]
+11-28 21:51:28.781   660  9081 W cameraserver: createConfiguredSurface: Camera 1: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+11-28 21:51:28.793   551  4912 I GCH_HalUtils: ======== App stream configuration ========
+11-28 21:51:28.793   551  4912 I GCH_HalUtils: == stream num: 2, operation_mode:0
+11-28 21:51:28.793   551  4912 I GCH_HalUtils: ==== [0]stream_id 0, type 0, format 34, res 1920x1080, usage 256, is_phy 0, phy_cam_id 0, group_id -1
+11-28 21:51:28.793   551  4912 I GCH_HalUtils: ==== [1]stream_id 1, type 0, format 33, res 1920x1440, usage 3, is_phy 0, phy_cam_id 0, group_id -1
+11-28 21:51:28.793   551  4912 I GCH_HalUtils: ======== App stream configuration ========
+11-28 21:51:28.794   551  4912 I GCH_ZslSnapshotCaptureSession: IsStreamConfigurationSupported: Software denoised not enabled
+11-28 21:51:28.794   551  4912 D GCH_BasicCaptureSession: IsStreamConfigurationSupported: BasicCaptureSession supports the stream config
+11-28 21:51:28.794   551  4912 D GCH_BasicCaptureSession: IsStreamConfigurationSupported: BasicCaptureSession supports the stream config
+11-28 21:51:28.795   551  4912 I GCH_ResultDispatcher: [Cam1_ResultDispatcher] ResultDispatcher: SetRealtimeThread OK
+11-28 21:51:28.795   551  4912 I StreamBufferCacheManager: Create: Created StreamBufferCacheManager.
+11-28 21:51:28.795   551  4912 I GCH_CameraDeviceSession: RegisterStreamsIntoCacheManagerLocked: [sbc] Registered stream 1 into SBC manager.
+11-28 21:51:28.791   551   551 W binder:551_5: type=1400 audit(0.0:65): avc:  denied  { sys_nice } for  capability=23  scontext=u:r:hal_camera_default:s0 tcontext=u:r:hal_camera_default:s0 tclass=capability permissive=0
+11-28 21:51:28.809   660 13408 I CameraService: Start camera streaming for com.lensora.ai (PID 11353, UID 10227)
+11-28 21:51:28.820   612   612 I SurfaceFlinger: Display 4619827259835644672 policy changed
+11-28 21:51:28.820   612   612 I SurfaceFlinger: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, inf Hz]} idleScreenConfig=nullptr}
+11-28 21:51:28.820   612   612 I SurfaceFlinger: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]} idleScreenConfig=nullptr}
+11-28 21:51:28.820   612   612 I SurfaceFlinger: 0 mode changes were performed under the previous policy
+11-28 21:51:28.820   612   612 D SurfaceFlinger: setDesiredMode 4619827259835644672 {mode={fps=60.00 Hz, modePtr={id=0, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+11-28 21:51:28.887   551 13413 I GCH_AidlCameraDeviceSession: ProcessBatchCaptureResult: First frame done
+11-28 21:51:28.912 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 8ms
+11-28 21:51:29.429 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 7ms
