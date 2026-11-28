@@ -386,7 +386,27 @@ class CameraController(private val context: Context) {
             if (builder != null && session != null) {
                 applyAdvancedModeToBuilder(builder, modeName, isStillCapture = false)
                 try {
-                    session.setRepeatingRequest(builder.build(), null, backgroundHandler)
+                    session.setRepeatingRequest(builder.build(), object : CameraCaptureSession.CaptureCallback() {
+                        private var frameCount = 0
+                        private var startTimeNs = 0L
+
+                        override fun onCaptureCompleted(
+                            session: CameraCaptureSession,
+                            request: CaptureRequest,
+                            result: TotalCaptureResult
+                        ) {
+                            val timestamp = result.get(CaptureResult.SENSOR_TIMESTAMP) ?: return
+                            if (startTimeNs == 0L) startTimeNs = timestamp
+                            frameCount++
+                            val elapsedSec = (timestamp - startTimeNs) / 1_000_000_000.0
+                            if (elapsedSec >= 10.0) {
+                                val fps = frameCount / elapsedSec
+                                Log.i("LensoraFpsScratch", "FPS_MEASUREMENT: Mode=$modeName, Frames=$frameCount, ElapsedSec=${String.format(Locale.US, "%.2f", elapsedSec)}, Fps=${String.format(Locale.US, "%.2f", fps)}")
+                                startTimeNs = timestamp
+                                frameCount = 0
+                            }
+                        }
+                    }, backgroundHandler)
                 } catch (hardwareEx: Exception) {
                     Log.w(tag, "Preview repeating request rejected by HAL for $modeName", hardwareEx)
                 }

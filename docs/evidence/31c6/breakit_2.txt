@@ -1,0 +1,300 @@
+﻿--------- beginning of main
+11-28 21:49:13.128 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:49:13.424 11353 11353 I CameraController: Applying Advanced Camera Mode: Astro
+11-28 21:49:13.496 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+--------- beginning of system
+11-28 21:49:13.498   773  2327 D CoreBackPreview: Window{6ed892c u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:13.548   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:13.612   773   902 I ImeTracker: com.lensora.ai:bbc502f4: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:13.618  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:13.621  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:13.621   773  2327 I ImeTracker: system_server:bf8fef9c: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:13.623  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:13.626   773  1993 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:13.627 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:13.627 11353 11353 I ImeTracker: com.lensora.ai:bbc502f4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:13.627   773   803 I ImeTracker: system_server:bf8fef9c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:13.628  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:13.680 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 11ms
+11-28 21:49:13.725 11353 11353 D LensoraDebug: Switching to mode VIDEO (Reset activeAdvancedModeName to AUTO)
+11-28 21:49:13.725 11353 11353 D LensoraDebug: Configuring universal CaptureRequest.Builder for mode: VIDEO
+11-28 21:49:13.725 11353 11353 D LensoraDebug: Applied safe FPS range: [7, 30]
+11-28 21:49:13.728 11353 11353 D LensoraDebug: Successfully applied mode VIDEO
+11-28 21:49:13.991 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:13.991 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:13.998 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:13.998 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:14.017 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@a28701e
+11-28 21:49:14.018   773  1993 D CoreBackPreview: Window{b40a258 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6c8ec22, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:14.373 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:14.373 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(367.0, 294.0, 714.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:14.373 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:14.395 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:14.410 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 5ms
+11-28 21:49:14.433   773   902 I ImeTracker: com.lensora.ai:f1bfdd1f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:14.434 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:14.434 11353 11353 I ImeTracker: com.lensora.ai:f1bfdd1f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:14.435  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:14.436  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:14.437   773  1312 I ImeTracker: system_server:896c4c9f: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:14.439   773   803 I ImeTracker: system_server:896c4c9f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:14.442  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:14.443   773  1312 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:14.445  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:14.662 11353 11353 I CameraController: Applying Advanced Camera Mode: Document
+11-28 21:49:14.698 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:14.699   773  1312 D CoreBackPreview: Window{b40a258 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:14.748   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:14.788   773   902 I ImeTracker: com.lensora.ai:82c50a88: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:14.794  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:14.795   773  1312 I ImeTracker: system_server:e0cf617c: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:14.796  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:14.797   773   803 I ImeTracker: system_server:e0cf617c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:14.797  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:14.799   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:14.800  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:14.811 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:14.811 11353 11353 I ImeTracker: com.lensora.ai:82c50a88: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:14.940 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:14.940 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:14.956 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:14.956 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:14.985 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@c90629c
+11-28 21:49:14.985   773  1312 D CoreBackPreview: Window{6c69cef u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@306fa01, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:15.292 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:15.293 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(353.0, 294.0, 728.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:15.293 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:15.298 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:15.318 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 5ms
+11-28 21:49:15.379   773   902 I ImeTracker: com.lensora.ai:2065974c: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:15.382  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:15.383   773  1312 I ImeTracker: system_server:72db203c: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:15.384 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:15.384   773   803 I ImeTracker: system_server:72db203c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:15.384 11353 11353 I ImeTracker: com.lensora.ai:2065974c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:15.385  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:15.389  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:15.390   773  1993 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:15.391  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:15.865 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:49:16.047 11353 11353 I CameraController: Applying Advanced Camera Mode: Astro
+11-28 21:49:16.071 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:16.083   773  2327 D CoreBackPreview: Window{6c69cef u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:16.086   773  2327 W NotificationService: Toast already killed. pkg=com.lensora.ai token=android.os.BinderProxy@29005c
+11-28 21:49:16.114   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:16.158   773   902 I ImeTracker: com.lensora.ai:933536f3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:16.159 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:16.159 11353 11353 I ImeTracker: com.lensora.ai:933536f3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:16.180  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:16.182  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:16.183   773  2327 I ImeTracker: system_server:4e610f99: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:16.184  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:16.185   773   803 I ImeTracker: system_server:4e610f99: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:16.185   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:16.187  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:16.306 11353 11353 D LensoraDebug: Switching to mode VIDEO (Reset activeAdvancedModeName to AUTO)
+11-28 21:49:16.306 11353 11353 D LensoraDebug: Configuring universal CaptureRequest.Builder for mode: VIDEO
+11-28 21:49:16.307 11353 11353 D LensoraDebug: Applied safe FPS range: [7, 30]
+11-28 21:49:16.308 11353 11353 D LensoraDebug: Successfully applied mode VIDEO
+11-28 21:49:16.406 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 8ms
+11-28 21:49:16.583 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:16.583 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:16.592 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:16.592 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:16.615 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@5b9dc6b
+11-28 21:49:16.615   773  2327 D CoreBackPreview: Window{7c6e1b7 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@789d889, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:16.731  1186  1327 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+11-28 21:49:16.732  1186  1327 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+11-28 21:49:17.030 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:17.031 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(349.0, 294.0, 731.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:17.031 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:17.035 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:17.062 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 10ms
+11-28 21:49:17.100   773   902 I ImeTracker: com.lensora.ai:f7b746fb: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:17.102 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:17.102 11353 11353 I ImeTracker: com.lensora.ai:f7b746fb: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:17.105   773  2327 I ImeTracker: system_server:9cefca8f: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:17.105  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:17.106  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:17.109   773   803 I ImeTracker: system_server:9cefca8f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:17.111  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:17.112   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:17.113  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:17.300 11353 11353 I CameraController: Applying Advanced Camera Mode: Document
+11-28 21:49:17.324 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:17.325   773  1312 D CoreBackPreview: Window{7c6e1b7 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:17.363   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:17.383   773   902 I ImeTracker: com.lensora.ai:660b6307: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:17.384 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:17.384 11353 11353 I ImeTracker: com.lensora.ai:660b6307: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:17.390   773  1993 I ImeTracker: system_server:1e312b89: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:17.390  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:17.391   773   803 I ImeTracker: system_server:1e312b89: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:17.391  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:17.393  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:17.396   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:17.397  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:17.567 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:17.567 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:17.580 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:17.580 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:17.602 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@23c4f69
+11-28 21:49:17.603   773  1846 D CoreBackPreview: Window{9ef5df0 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f1e0afa, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:17.994 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:17.994 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(349.0, 294.0, 731.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:17.994 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:17.998 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:18.021 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 7ms
+11-28 21:49:18.072   773   902 I ImeTracker: com.lensora.ai:59365b60: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:18.081 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:18.081 11353 11353 I ImeTracker: com.lensora.ai:59365b60: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:18.084  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:18.085   773  1993 I ImeTracker: system_server:156970e: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:18.085   773   803 I ImeTracker: system_server:156970e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:18.085  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:18.090  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:18.091   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:18.092  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:18.273 11353 11353 I CameraController: Applying Advanced Camera Mode: Document
+11-28 21:49:18.293 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:18.294   773  1846 D CoreBackPreview: Window{9ef5df0 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:18.326   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:18.362   773   902 I ImeTracker: com.lensora.ai:f100dc20: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:18.363 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:18.364 11353 11353 I ImeTracker: com.lensora.ai:f100dc20: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:18.364  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:18.366  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:18.367   773  1846 I ImeTracker: system_server:3b4bfb3d: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:18.368  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:18.370   773   803 I ImeTracker: system_server:3b4bfb3d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:18.370   773  1846 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:18.373  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:18.539 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:18.539 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:18.552 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:18.552 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:18.586 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@8656693
+11-28 21:49:18.586   773  1846 D CoreBackPreview: Window{f146e05 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9add267, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:18.680   773  1846 W NotificationService: Toast already killed. pkg=com.lensora.ai token=android.os.BinderProxy@1b88eb2
+11-28 21:49:18.933 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:18.934 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(349.0, 294.0, 731.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:18.934 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:18.942 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:18.957 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 18ms
+11-28 21:49:19.013   773   902 I ImeTracker: com.lensora.ai:a4fe637a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:19.014 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:19.014 11353 11353 I ImeTracker: com.lensora.ai:a4fe637a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:19.022  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:19.023  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:19.025   773  1846 I ImeTracker: system_server:183c73e1: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:19.026   773   803 I ImeTracker: system_server:183c73e1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:19.027  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:19.029   773  1846 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:19.030  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:19.059   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.059   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.059   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.060   773  1741 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:49:19.189 11353 11353 I CameraController: Applying Advanced Camera Mode: Document
+11-28 21:49:19.207 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:19.208   773  1846 D CoreBackPreview: Window{f146e05 u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:19.240   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:19.278   773   902 I ImeTracker: com.lensora.ai:d5c4e6bb: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:19.279 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:19.279 11353 11353 I ImeTracker: com.lensora.ai:d5c4e6bb: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:19.281  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:19.282  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:19.282   773  1846 I ImeTracker: system_server:153f6dc: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:19.283   773   803 I ImeTracker: system_server:153f6dc: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:19.283  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:19.285   773  1846 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:19.286  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:19.437 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:19.437 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:19.449 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:19.449 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:19.464 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@ac01c2d
+11-28 21:49:19.465   773  1312 D CoreBackPreview: Window{cae395e u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3dbdaf8, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:19.758 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:19.758 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(349.0, 294.0, 731.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:19.758 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:19.770 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:19.805 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 12ms
+11-28 21:49:19.832   773   902 I ImeTracker: com.lensora.ai:5a3874b4: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:19.834 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:19.835 11353 11353 I ImeTracker: com.lensora.ai:5a3874b4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:19.835  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:19.837  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:19.838   773  1846 I ImeTracker: system_server:5e240f70: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:19.840  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:19.845   773  1846 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:19.849  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:19.855   773   803 I ImeTracker: system_server:5e240f70: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:20.031 11353 11353 I CameraController: Applying Advanced Camera Mode: Document
+11-28 21:49:20.050 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:20.051   773  1993 D CoreBackPreview: Window{cae395e u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:20.095   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:20.114   773   902 I ImeTracker: com.lensora.ai:d43bce01: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:20.115 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:20.115 11353 11353 I ImeTracker: com.lensora.ai:d43bce01: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:20.124   773  2327 I ImeTracker: system_server:ed56f1f3: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:20.124  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:20.125   773   803 I ImeTracker: system_server:ed56f1f3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:20.125  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:20.130  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:20.131   773  2327 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:20.133  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:20.309 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:20.309 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:20.318 11353 11353 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-28 21:49:20.318 11353 11353 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-28 21:49:20.334 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@7b8ee24
+11-28 21:49:20.335   773  2327 D CoreBackPreview: Window{83c7a3b u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e300ced, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:49:20.634 11353 11353 D SwipeDbg: Down: local=(Offset(416.0, 1575.0)), root=(Offset(416.0, 1638.0)), screenSize=(1080.0 x 2274.0), 15%Threshold=162.0
+11-28 21:49:20.634 11353 11353 D SwipeDbg: Rects - TopBar: Rect.fromLTRB(0.0, 126.0, 1080.0, 294.0), AiBadge: Rect.fromLTRB(349.0, 294.0, 731.0, 393.0), ZoomPills: Rect.fromLTRB(330.0, 1747.0, 751.0, 1858.0), Carousel: Rect.fromLTRB(0.0, 1890.0, 1080.0, 1995.0), Shutter: Rect.fromLTRB(84.0, 2027.0, 996.0, 2242.0)
+11-28 21:49:20.634 11353 11353 D SwipeDbg: InTopBar: false, InAiBadge: false, InPills: false, InCarousel: false, InShutter: false
+11-28 21:49:20.639 11353 11353 D SwipeDbg: End: totalDx=0.0, totalDy=0.0, maxPointers=1, decision=NONE
+11-28 21:49:20.673 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 2ms
+11-28 21:49:20.689   773   902 I ImeTracker: com.lensora.ai:d8e40835: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:20.692  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:20.694  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:20.695   773  1993 I ImeTracker: system_server:a1966c12: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:20.696   773   803 I ImeTracker: system_server:a1966c12: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:20.697  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:20.698   773  1993 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:20.701  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:20.703 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:20.703 11353 11353 I ImeTracker: com.lensora.ai:d8e40835: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:21.196 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 3ms
+11-28 21:49:21.245   773  2327 W NotificationService: Toast already killed. pkg=com.lensora.ai token=android.os.BinderProxy@d847ca0
+11-28 21:49:21.380 11353 11353 I CameraController: Applying Advanced Camera Mode: Astro
+11-28 21:49:21.404 11353 11353 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+11-28 21:49:21.405   773  1846 D CoreBackPreview: Window{83c7a3b u0 com.lensora.ai/com.lensora.ai.MainActivity}: Setting back callback null
+11-28 21:49:21.443   773   803 V WindowManager: Unknown focus tokens, dropping reportFocusChanged
+11-28 21:49:21.461   773   902 I ImeTracker: com.lensora.ai:b46dc7b0: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-28 21:49:21.463 11353 11353 D InsetsController: hide(ime())
+11-28 21:49:21.463 11353 11353 I ImeTracker: com.lensora.ai:b46dc7b0: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-28 21:49:21.465  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2057 
+11-28 21:49:21.466  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+11-28 21:49:21.466   773  1993 I ImeTracker: system_server:b7ddf8b4: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-28 21:49:21.468   773   803 I ImeTracker: system_server:b7ddf8b4: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:49:21.469  1538  1538 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1318 onStartInput(EditorInfo{EditorInfo{packageName=com.lensora.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-28 21:49:21.470   773  1993 W PackageConfigPersister: App-specific configuration not found for packageName: com.lensora.ai and userId: 0
+11-28 21:49:21.472  1538  1538 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+11-28 21:49:21.621 11353 11353 D LensoraDebug: Switching to mode VIDEO (Reset activeAdvancedModeName to AUTO)
+11-28 21:49:21.621 11353 11353 D LensoraDebug: Configuring universal CaptureRequest.Builder for mode: VIDEO
+11-28 21:49:21.621 11353 11353 D LensoraDebug: Applied safe FPS range: [7, 30]
+11-28 21:49:21.623 11353 11353 D LensoraDebug: Successfully applied mode VIDEO
+11-28 21:49:21.702 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:49:22.212 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:49:22.693 13322 13322 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+11-28 21:49:22.723 11353 11402 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 1ms
+11-28 21:49:22.872  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+11-28 21:49:22.875  2286  2286 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'

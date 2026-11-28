@@ -1,0 +1,474 @@
+﻿--------- beginning of main
+11-28 21:56:09.859 11353 11403 D SceneClassifier: AI Director Analysis: box=null, hint=null, label=Γ£¿ AI: Landscape, source=HEURISTIC_ENGINE in 2ms
+11-28 21:56:10.111   612   711 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+--------- beginning of system
+11-28 21:56:10.128   773   841 I ActivityManager: Killing 11353:com.lensora.ai/u0a227 (adj 0): permissions revoked
+11-28 21:56:10.146   773   773 D PermissionMonitor: setLocalNetworkPermissions in onPermissionsChanged took 12811 microseconds.
+11-28 21:56:10.154   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.170   660 13415 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.171   660 13415 E libbinder.IPCThreadState: Binder transaction failure. id: 3474118, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.171   660 13415 E Surface : [SurfaceTexture-0-11353-0](id:2c5900000001) queueBuffer: error queuing buffer, -2147483646
+11-28 21:56:10.171   660 13415 E Camera3-PreviewFrameSpacer: queueBufferToClientLocked: Failed to queue buffer to client: Unknown error 2147483646(-2147483646)
+11-28 21:56:10.172   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.173   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474114, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.173   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.173   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.177   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.177   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474125, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.177   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.177   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.181   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.181   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474128, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.181   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.182   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.187   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.187   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474131, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.187   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.187   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.187   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.187   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474134, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.187   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.187   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.188   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.189   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474136, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.189   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.189   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.189   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.189   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474138, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.190   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.191   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.191   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.192   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474140, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.192   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.192   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.192   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.193   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474142, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.193   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.193   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.193   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.193   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474144, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.193   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.193   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.193   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.193   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474146, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.193   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.193   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.194   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.194   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474148, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.194   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.194   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.195   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.195   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474150, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.195   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.195   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.195   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.195   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474152, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.195   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.195   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.195   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.195   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474154, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.195   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.196   773   841 W ActivityTaskManager: Force removing ActivityRecord{215583178 u0 com.lensora.ai/.MainActivity t20}: app died, no saved state
+11-28 21:56:10.196   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.196   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.196   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474156, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.196   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.196   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.197   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474158, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.197   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.197   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474160, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.197   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.197   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474162, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.197   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.197   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.198   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474164, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.198   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.198   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474166, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.198   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.198   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474168, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.198   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.198   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.199   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.199   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474170, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.199   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.199   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.200   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.200   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474172, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.200   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.200   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.200   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.200   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474174, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.200   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.200   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.200   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.200   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474176, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.200   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.201   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.201   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.201   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474178, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.201   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.201   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.202   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.202   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474180, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.202   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.202   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.202   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.202   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474183, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.202   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.202   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.203   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.203   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474185, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.203   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.203   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.203   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.203   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474187, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.204   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.205   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.205   660 13411 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.206   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.206   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474191, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.206   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.206   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.207   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.207   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474193, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.207   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.207   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.207   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.207   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474195, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.207   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.207   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.207   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.207   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474197, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.208   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.208   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.208   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.208   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474199, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.208   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.208   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.208   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.208   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474201, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.208   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.208   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.209   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474203, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.209   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.209   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474205, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.209   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.209   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474207, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.209   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.209   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.210   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474209, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.210   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.210   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474211, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.210   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.210   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474213, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.210   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.210   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.210   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474215, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.211   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.211   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.211   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.211   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474217, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.211   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.211   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.212   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.212   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474219, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.212   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.212   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.212   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.212   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474221, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.212   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.212   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.213   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474223, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.213   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.213   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474225, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.213   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.213   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474227, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.213   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.213   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.213   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474229, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.213   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.214   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.214   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.214   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474231, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.214   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.214   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.214   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.214   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474233, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.214   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.214   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.215   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474236, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.215   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.215   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474238, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.215   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.215   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474240, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.215   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.215   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.216   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.216   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474242, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.216   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.216   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.216   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.216   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474244, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.216   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.217   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474246, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.217   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.217   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474248, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.217   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.217   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474250, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.217   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.217   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.218   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474252, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.218   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.218   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474254, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.218   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.218   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474256, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.218   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Unknown error 2147483646 (-2147483646)
+11-28 21:56:10.218   660 13409 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.218   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474258, cmd: BR_DEAD_REPLY (29189), error: -3 (No such process)
+11-28 21:56:10.218   660 13409 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Broken pipe (-32)
+11-28 21:56:10.218   660 13409 E libbinder.IPCThreadState: Binder transaction failure. id: 3474259, cmd: BR_DEAD_REPLY (29189), error: -3 (No such process)
+11-28 21:56:10.263   660 13415 E Surface : [SurfaceTexture-0-11353-0](id:2c5900000001) queueBuffer: error queuing buffer, -32
+11-28 21:56:10.267   660  9081 D Camera2ClientBase: Camera 1: Shutting down
+11-28 21:56:10.273   660  9081 E cameraserver: getConsumerName failed to transact: -32
+11-28 21:56:10.273   660  9081 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.274   660  9081 E libbinder.IPCThreadState: Binder transaction failure. id: 3474286, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.274   660  9081 E cameraserver: getConsumerName failed to transact: -2147483646
+11-28 21:56:10.288   773   801 W Looper  : Slow dispatch took 146ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1a74931 m=0
+11-28 21:56:10.340   660 13415 E Surface : [SurfaceTexture-0-11353-0](id:2c5900000001) queueBuffer: error queuing buffer, -32
+11-28 21:56:10.341   773   841 D ActivityManager: quick sync unfreeze 3149 for 1
+11-28 21:56:10.344   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:10.422   612  1282 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for descriptor: '(not cached)'
+11-28 21:56:10.457 11858 11879 V WindowManagerShell: Transition requested (#38): android.os.BinderProxy@33cd6eb TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=20 effectiveUid=10227 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.lensora.ai/.MainActivity } baseActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} topActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} origActivity=null realActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} numActivities=1 lastActiveTime=4477691 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@f254c48} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{7cf9ae1 com.lensora.ai.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatMode=undefinedundefined} topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 38 }
+11-28 21:56:10.464   660 13408 I CameraService: Stop camera streaming for com.lensora.ai (PID 0, UID 10227)
+11-28 21:56:10.465   660  9081 I CameraLatencyHistogram: ProcessCaptureRequest latency histogram (3170) samples:
+11-28 21:56:10.465   660  9081 I CameraLatencyHistogram:        40     80    120    160    200    240    280    320    360    inf (max ms)
+11-28 21:56:10.465   660  9081 I CameraLatencyHistogram:      0.38   1.04   98.36   0.16   0.06   0.00   0.00   0.00   0.00   0.00 (%)
+11-28 21:56:10.484   773  1846 E AppOps  : Operation not started: uid=10227 pkg=com.lensora.ai(null) op=CAMERA
+11-28 21:56:10.488   773   841 D ActivityManager: sync unfroze 3149 com.google.android.googlequicksearchbox:googleapp for 12
+11-28 21:56:10.499   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:10.500   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:10.529   773   841 D ActivityManager: sync unfroze 3858 com.android.chrome for 12
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.544   773   871 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:10.550 11858 11879 V ShellDesktopMode: DesktopTasksController: handleRequest request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=20 effectiveUid=10227 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.lensora.ai/.MainActivity } baseActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} topActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} origActivity=null realActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity} numActivities=1 lastActiveTime=4477691 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@f254c48} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{7cf9ae1 com.lensora.ai.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatMode=undefinedundefined} topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransition = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, flags = 0, debugId = 38 }
+11-28 21:56:10.551 11858 11879 V ShellDesktopMode: DesktopTasksController: skipping handleRequest reason=triggerTask's display doesn't support desktop mode
+11-28 21:56:10.584   773   841 D ActivityManager: sync unfroze 3432 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 12
+11-28 21:56:10.621   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:10.621   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:10.643   773   841 W ProcessStats: Tracking association SourceState{4e53da7 com.google.android.googlequicksearchbox:googleapp/10158 BTop #4659} whose proc state 2 is better than process ProcessState{70741e8 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/10158 pkg=com.google.android.googlequicksearchbox} proc state 15 (0 skipped)
+11-28 21:56:10.689   660  9081 I CameraProviderManager: Camera device device@1.1/internal/1 torch status is now AVAILABLE_OFF
+11-28 21:56:10.689   660  9081 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=1, newStatus=1
+11-28 21:56:10.690   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.690   660  9081 E libbinder.IPCThreadState: Binder transaction failure. id: 3474521, cmd: BR_DEAD_REPLY (29189), error: -3 (No such process)
+11-28 21:56:10.690   660  9081 E CameraService: broadcastTorchModeStatus: Failed to trigger onTorchStatusChanged for 10227:11353: -129
+11-28 21:56:10.690   660  9081 E CameraService: handleBinderStatus: Muting similar errors from listener 10227:11353
+11-28 21:56:10.694   551   590 I StreamBufferCacheManager: ~StreamBufferCacheManager: Destroying stream buffer cache manager.
+11-28 21:56:10.694   551 13414 I StreamBufferCacheManager: WorkloadThreadLoop: Exiting stream buffer cache manager workload thread.
+11-28 21:56:10.701   660  9081 E Surface : [SurfaceTexture-0-11353-0](id:2c5900000001) Surface failed to disconnect. Cleaning up internals anyway. Error -32 (DEAD_OBJECT).
+11-28 21:56:10.717  3149  3149 D ViewRootImpl: Skipping stats log for color mode
+11-28 21:56:10.726   660   751 I CameraService: Camera 1: Access for "com.lensora.ai" has been restricted, isUidTrusted 0, isUidActive 1 isUidVisible 0, isCameraPrivacyEnabled 0 procState 20
+11-28 21:56:10.764   612   612 I SurfaceFlinger: Display 4619827259835644672 policy changed
+11-28 21:56:10.764   612   612 I SurfaceFlinger: Previous: {defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[60.00 Hz, inf Hz], render=[60.00 Hz, 60.00 Hz]} idleScreenConfig=nullptr}
+11-28 21:56:10.764   612   612 I SurfaceFlinger: Current:  DisplayManagerPolicy{defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, 60.00 Hz]}, appRequestRanges={physical=[0.00 Hz, inf Hz], render=[0.00 Hz, inf Hz]} idleScreenConfig=nullptr}
+11-28 21:56:10.764   612   612 I SurfaceFlinger: 0 mode changes were performed under the previous policy
+11-28 21:56:10.764   612   612 D SurfaceFlinger: setDesiredMode 4619827259835644672 {mode={fps=60.00 Hz, modePtr={id=0, vsyncRate=60.00 Hz, peakRefreshRate=60.00 Hz}}, emitEvent=true, force=false}
+11-28 21:56:10.771   660  9081 W Camera3-OutputStream: disconnectLocked: While disconnecting stream 0 from native window, the native window died from under us
+11-28 21:56:10.771   660  9081 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (3235) samples:
+11-28 21:56:10.772   660  9081 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+11-28 21:56:10.772   660  9081 I CameraLatencyHistogram:      99.23   0.40   0.09   0.06   0.03   0.09   0.00   0.03   0.00   0.06 (%)
+11-28 21:56:10.772   660  9081 W libbinder.IPCThreadState: Transaction failed because process frozen.
+11-28 21:56:10.772   660  9081 E libbinder.IPCThreadState: Binder transaction failure. id: 3474542, cmd: BR_FROZEN_REPLY (29202), error: 0 (Success)
+11-28 21:56:10.772   660  9081 E Surface : [ImageReader-1920x1440f21m2-11353-2](id:2c590000000d) Surface failed to disconnect. Cleaning up internals anyway. Error -2147483646 (FAILED_TRANSACTION).
+11-28 21:56:10.773   660  9081 E Camera3-OutputStream: disconnectLocked: Unable to disconnect stream 1 from native window (error -2147483646 Unknown error 2147483646)
+11-28 21:56:10.808  1194  1194 D b/417220811: invalidateLoadedTasks - previous requestLoadId: -1
+11-28 21:56:10.809   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.810   660  9081 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.810   660  9081 I CameraService: disconnect: Disconnected client for camera 1 for PID 0
+11-28 21:56:10.810   660   751 D Camera2ClientBase: Camera 1: Shutting down
+11-28 21:56:10.810   660   751 E CameraServiceProxyWrapper: logClose: SessionStatsMap should contain camera 1 before it's closed
+11-28 21:56:10.907   660  4227 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:10.910   773   801 W Looper  : Slow dispatch took 231ms android.ui app=system_server main=false group=TOP_APP h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@1a74931 m=0
+11-28 21:56:11.125   773   872 D ActivityManager: sync unfroze 2664 com.android.vending:background for 6
+11-28 21:56:11.269  2664  2764 I Finsky:background: [41] Stats for Executor: bgExecutor ymz@1adff59[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 299]
+11-28 21:56:11.283  2664  2764 I Finsky:background: [41] Stats for Executor: LightweightExecutor ymz@29654cd[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 293]
+11-28 21:56:11.284  2664  2764 I Finsky:background: [41] Stats for Executor: BlockingExecutor ymz@6b88e89[Running, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 50]
+11-28 21:56:11.368   660   751 I CameraService: Camera 1: Access for "com.lensora.ai" has been restricted, isUidTrusted 0, isUidActive 0 isUidVisible 0, isCameraPrivacyEnabled 0 procState 20
+11-28 21:56:11.485   773  1855 W ActivityTaskManager: callingPackage for (uid=2000, pid=13543) has no WPC
+11-28 21:56:11.486   773  1855 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:56:11.486   773  1855 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:56:11.490   773  1855 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3ad95312 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-28 21:56:11.491   773  1855 W TransitionChain: Combining startAct into #38(CLOSE|R|0x0) from appDied
+11-28 21:56:11.521   773  1855 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:56:11.521   773  1855 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:56:11.521   773  1855 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=null activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:56:11.521   773  1855 V WindowManager: TaskLaunchParamsModifier:phase=3 task=null activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:56:11.596   773  1855 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 not entering desktop mode, skipping
+11-28 21:56:11.596   773  1855 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{107178275 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:56:11.642  3149  3149 I dqkd    : onMoveToForeground
+11-28 21:56:11.650   773  1855 I ActivityTaskManager: Add Task{cd7673b #20 type=standard A=10227:com.lensora.ai} to hidden list because adding Task{e0743d9 #24 type=standard A=10227:com.lensora.ai}
+11-28 21:56:11.663   773  1855 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.lensora.ai/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+11-28 21:56:11.701   773   803 W ActivityManager: ProcessRecord{2ee7896 0:com.lensora.ai/u0a227} is attached to a previous process 11353
+11-28 21:56:11.708  1194  1194 D RecentsView: onTaskDisplayChanged: 24, new displayId = 0
+11-28 21:56:11.712   773   803 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3ad95312 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-28 21:56:11.771   773  1855 D CompatChangeReporter: Compat change id reported: 309578419; UID 10227; state: ENABLED
+11-28 21:56:11.782   773   803 W ActivityManager: Slow operation: 85ms so far, now at startProcess: done starting proc!
+11-28 21:56:11.810 11858 11879 D ShellDesktopMode: DesktopRepository: Removes freeform task: taskId=20
+11-28 21:56:11.817  1194  1194 D b/417220811: invalidateLoadedTasks - previous requestLoadId: -1
+11-28 21:56:11.835   660   751 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:11.842   773   773 W Looper  : Slow dispatch took 161ms main app=system_server main=true group=FOREGROUND h=android.app.job.JobServiceEngine$JobHandler c=null m=2
+11-28 21:56:11.845 11858 11879 W ShellDesktopMode: DesktopRepository: No display id found for task: taskId=20
+11-28 21:56:11.847  1194  1194 D b/417220811: invalidateLoadedTasks - previous requestLoadId: -1
+11-28 21:56:11.902 11858 11888 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda12@cb5c597
+11-28 21:56:11.907   773  1993 D CoreBackPreview: Window{4f7e402 u0 Splash Screen com.lensora.ai}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9043e4e, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+11-28 21:56:12.096  2664  2664 I Finsky:background: [2] SCH: job service start with id 10134.
+11-28 21:56:12.130   773   803 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{259427453 u0 com.google.android.googlequicksearchbox/.OneSearchActivity t19}
+11-28 21:56:12.134  3149  3149 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): kwq@c11263
+11-28 21:56:12.136   773  1993 D CoreBackPreview: Window{496ccd7 u0 com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.OneSearchActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1e7b6f, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+11-28 21:56:12.156   773   803 W ActivityTaskManager: Activity pause timeout for ActivityRecord{259427453 u0 com.google.android.googlequicksearchbox/.OneSearchActivity t19}
+11-28 21:56:12.163   773   988 D BackgroundInstallControlService: Package event received: 0
+11-28 21:56:12.209   660   751 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+11-28 21:56:12.265  1194  1194 D b/417220811: invalidateLoadedTasks - previous requestLoadId: -1
+11-28 21:56:12.356   773   814 W libprocessgroup: Still waiting on process(es) to exit for cgroup /sys/fs/cgroup/apps/uid_10227/pid_11353 after 2208 ms
+11-28 21:56:12.357   773   814 E libprocessgroup: Unable to remove cgroup /sys/fs/cgroup/apps/uid_10227/pid_11353: Device or resource busy
+11-28 21:56:12.497   773  1855 D ConnectivityService: requestNetwork for uid/pid:10158/3149 activeRequest: null callbackRequest: 284 [NetworkRequest [ REQUEST id=285, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10158 RequestorUid: 10158 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST
+11-28 21:56:12.554   773   939 D ConnectivityService: NetReassign [285 : null ΓåÆ 100] [c 1] [a 24] [i 26]
+11-28 21:56:12.654  2664 13553 I Finsky:background: [109] SCH: Satisfied jobs for 10134 are: 47-15
+11-28 21:56:12.670   773  1855 W ContentProviderHelper: Slow operation: 105ms so far, now at getContentProviderImpl: after updateOomAdj
+11-28 21:56:12.676   773  1855 W ContentProviderHelper: Slow operation: 112ms so far, now at getContentProviderImpl: done!
+11-28 21:56:12.682   773   933 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=285, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10158 RequestorUid: 10158 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-28 21:56:12.690   773   933 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=285, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10158 RequestorUid: 10158 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-28 21:56:12.706   773   933 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=285, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10158 RequestorUid: 10158 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-28 21:56:12.707   773   933 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=285, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10158 RequestorUid: 10158 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]
+11-28 21:56:12.720   773  2107 V ActivityManager: Got obituary of 11353:com.lensora.ai
+11-28 21:56:12.752   773   813 W ActivityManager: Slow operation: 1040ms so far, now at startProcess: asking zygote to start proc
+11-28 21:56:12.771   773   796 I WindowManager: WIN DEATH: Window{2c4050b u0 com.lensora.ai/com.lensora.ai.MainActivity}
+11-28 21:56:12.786   773   803 W ActivityManager: setHasOverlayUi called on unknown pid: 11353
+11-28 21:56:12.813   773  2102 I ImeTracker: com.lensora.ai:cec598d6: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+11-28 21:56:12.813   773  2102 I ImeTracker: com.lensora.ai:cec598d6: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-28 21:56:12.845   620   620 I adbd    : Remote process closed the socket (on MSG_PEEK)
+11-28 21:56:12.878 10818 10818 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.inappreach.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-28 21:56:12.878 10818 10818 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.inappreach.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+11-28 21:56:13.002 13558 13558 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: package
+11-28 21:56:13.013   773   773 D PermissionMonitor: setLocalNetworkPermissions in onPermissionsChanged took 29 microseconds.
+11-28 21:56:13.072  2664 13552 I Finsky:background: [108] SCH: Job 47-15 starting
+11-28 21:56:13.103  2664  2664 I Finsky:background: [2] WM::SCH: Logging work start for 47-15
+11-28 21:56:13.171   542   542 D Zygote  : Forked child process 13564
+11-28 21:56:13.184   773   813 W ActivityManager: Slow operation: 1472ms so far, now at startProcess: returned from zygote!
+11-28 21:56:13.187   773   813 W ActivityManager: Slow operation: 1474ms so far, now at startProcess: done updating battery stats
+11-28 21:56:13.190   773   813 W ActivityManager: Slow operation: 1477ms so far, now at startProcess: building log message
+11-28 21:56:13.190   773   813 I ActivityManager: Start proc 13564:com.lensora.ai/u0a227 for next-top-activity {com.lensora.ai/com.lensora.ai.MainActivity}
+11-28 21:56:13.190   773   813 W ActivityManager: Slow operation: 1477ms so far, now at startProcess: starting to update pids map
+11-28 21:56:13.191   773   813 W ActivityManager: Slow operation: 1479ms so far, now at startProcess: done updating pids map
+11-28 21:56:13.257   542   542 I Zygote  : Process 11353 exited due to signal 9 (Killed)
+11-28 21:56:13.283  2286  4168 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+11-28 21:56:13.290  2286  4168 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_AdsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.293  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.298  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_DynamiteLoader_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.302  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_DynamiteModulesA_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.306  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_DynamiteModulesC_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.315  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_GoogleCertificates_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.337  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_MapsDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.341  2286  2291 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~PNQIiZKIJOD72IL0Jgdm-A==/com.google.android.gms-PG5eLsm9F_rOQoJNlavStA==/oat/x86_64/split_MeasurementDynamite_installtime.odex) is kOatUpToDate with filter 'speed' executable 'false'
+11-28 21:56:13.344  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-PlayCloudSearch.optional_253434100000.apk has no usable artifacts
+11-28 21:56:13.345  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+11-28 21:56:13.347  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+11-28 21:56:13.348  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+11-28 21:56:13.351  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_264564100800.apk has no usable artifacts
+11-28 21:56:13.359  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-MlkitBarcodeUi.optional_253434100800.apk has no usable artifacts
+11-28 21:56:13.375  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-Appsearch.optional_253434100800.apk has no usable artifacts
+11-28 21:56:13.380  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-TfliteDynamiteDynamite.integ_264010405100800.apk has no usable artifacts
+11-28 21:56:13.388  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-VisionOcr.optional_264564100000.apk has no usable artifacts
+11-28 21:56:13.404  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-Appsearch.optional_264564100800.apk has no usable artifacts
+11-28 21:56:13.407  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-PlayCloudSearch.optional_264564100000.apk has no usable artifacts
+11-28 21:56:13.410  2286  2291 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BCD37DA6707F74E3F78AB9C0F65BC34E65B1F2E1/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+11-28 21:56:13.415  2286  2291 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+11-28 21:56:13.530   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.531   773  1314 V Configuration: Updating configuration, locales updated from [] to [en_US]
+11-28 21:56:13.705 13564 13564 I Zygote  : Process 13564 created for com.lensora.ai
+11-28 21:56:13.719 13564 13564 I com.lensora.ai: Late-enabling -Xcheck:jni
+11-28 21:56:13.807   773  1314 D FileUtils: Rounded bytes from 2061946880 to 4000000000
+11-28 21:56:13.954  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5114
+11-28 21:56:13.955  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5129
+11-28 21:56:13.955  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5115
+11-28 21:56:13.955  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5116
+11-28 21:56:13.955  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5118
+11-28 21:56:13.955  2664  2784 E Finsky:background: [51] [Counters] attempted to use a non-positive increment for: 5119
+11-28 21:56:13.975  3149  3149 I Choreographer: Skipped 195 frames!  The application may be doing too much work on its main thread.
+11-28 21:56:14.128  2664  2771 I Finsky:background: [46] SCH: Received scheduling request: Id: 47-30, Constraints: [{ L: 0, D: 172800000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+11-28 21:56:14.198   773   858 W ActivityTaskManager: callingPackage for (uid=2000, pid=13569) has no WPC
+11-28 21:56:14.199   773   858 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:56:14.199   773   858 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=null display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:56:14.203   773   858 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3ad95312 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-28 21:56:14.205   773   858 W TransitionChain: Combining startAct into #38(CLOSE|R|0x0) from appDied
+11-28 21:56:14.205   773   858 V WindowManager: DesktopModeLaunchParamsModifier: phase= 0 task=null activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 task null, skipping
+11-28 21:56:14.205   773   858 V WindowManager: TaskLaunchParamsModifier:phase=0 task=null activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity t-1} display-area-from-current-params=null display-area-from-default-fallback=DefaultTaskDisplayArea@131926325 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325
+11-28 21:56:14.205   773   858 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 not entering desktop mode, skipping
+11-28 21:56:14.206   773   858 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:56:14.206   773   858 V WindowManager: DesktopModeLaunchParamsModifier: phase= 3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 not entering desktop mode, skipping
+11-28 21:56:14.211   773   858 V WindowManager: TaskLaunchParamsModifier:phase=3 task=Task{e0743d9 #24 type=standard A=10227:com.lensora.ai} activity=ActivityRecord{5167323 u0 com.lensora.ai/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@131926325 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@131926325 skip-bounds-fullscreen
+11-28 21:56:14.214   773   858 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.lensora.ai/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=3
+11-28 21:56:14.229 11858 11879 D WindowManagerShell: onActivityRestartAttempt: topActivity=ComponentInfo{com.lensora.ai/com.lensora.ai.MainActivity}, wasVisible=false, displayId=0, pipDisplayLayoutState#displayId=0
+11-28 21:56:14.336   773   939 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+11-28 21:56:14.342   773   939 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+11-28 21:56:14.342   773   939 D InetDiagMessage: Destroyed live tcp sockets for uids={10227, 20227} in 9ms
