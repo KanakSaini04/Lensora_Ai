@@ -1,6 +1,6 @@
 # 📸 Lensora_Ai — The Native Computational Camera
 
-> **AI-First • 100% Offline • Zero CameraX • Pure Camera2 L0-L4 Architecture**
+> **AI-First • Offline-First & Free of Cost • Zero CameraX • Pure Camera2 L0-L4 Architecture**
 
 ---
 
@@ -8,7 +8,7 @@
 
 **Lensora_Ai** (`com.lensora.ai`) is an enterprise-grade, native Android computational camera application built on **Android 16 (API 36)** using **Jetpack Compose**, **Material 3 (Obsidian Royal Theme)**, **Hilt**, and a custom **Camera2 L0 Safe Core HAL Engine** (strictly zero CameraX dependencies).
 
-It delivers high-end computational photography entirely **100% offline** on device hardware—featuring real-time AI preview scene classification, LaMa GPU inpainting object erasing, $512 \times 512$ tiled neural image enhancement, 24fps cinematic recording with letterboxing, 3D LUT color science grading, real-time system diagnostics, and Google Drive Cloud Vault backup with SHA-256 local master auto-purge.
+It delivers high-end computational photography on-device. Offline-first and free of cost. All AI inference runs on-device. Network is allowed only for free services the owner has approved: GitHub Release model downloads and Google Drive Cloud Vault (free tier). No paid API, no billing account, no API key or secret in the APK or repo, no analytics or ads. Any new network feature needs owner approval. It features real-time AI preview scene classification, LaMa GPU inpainting object erasing, $512 \times 512$ tiled neural image enhancement, 24fps cinematic recording with letterboxing, 3D LUT color science grading, real-time system diagnostics, and Google Drive Cloud Vault backup with SHA-256 local master auto-purge.
 
 ---
 
@@ -137,7 +137,7 @@ Before submitting review packages or pull requests, run the review preparation s
 
 ---
 
-## 🤖 Neural AI Models (100% Offline Inference)
+## 🤖 Neural AI Models (On-Device Inference)
 
 LaMa Dilated object inpainting executes via `GpuDelegate()`. Real-ESRGAN v2 super-resolution engine executes via multi-threaded CPU (`setNumThreads(4)` with XNNPACK) yielding 2x net resolution scale (4x model tile scale):
 
@@ -182,7 +182,7 @@ LaMa Dilated object inpainting executes via `GpuDelegate()`. Real-ESRGAN v2 supe
 - **Android Studio**: NOT VERIFIED (Environment patch variable unexposed)
 - **JDK**: Java 17
 - **Android SDK**: Compile SDK 36, Min SDK 33, Target SDK 35
-- **Unit Test Suite**: 21 passed unit tests (`21/21 pass`)
+- **Unit Test Suite**: 152 passed unit tests across 24 test classes (`152/152 pass`)
 
 ### Build Commands
 ```bash
@@ -190,7 +190,7 @@ LaMa Dilated object inpainting executes via `GpuDelegate()`. Real-ESRGAN v2 supe
 git clone https://github.com/KanakSaini04/Lensora_Ai.git
 cd Lensora_Ai
 
-# Run unit tests (96/96 pass across 20 test classes)
+# Run unit tests (152/152 pass across 24 test classes)
 ./gradlew testDebugUnitTest
 
 # Assemble Debug APK

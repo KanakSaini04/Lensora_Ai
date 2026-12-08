@@ -2,6 +2,11 @@
 
 ## Master Build Mode (Phases P0 - P9 - 100% COMPLETE)
 
+- [x] **Step 31c6: Evidence-Only Correction Pass**
+  - **Correction & Evidence Audit**: Evidence-only correction pass on Redmi Note 13 Pro 5G (`5ceab3e6`) and `emulator-5554`. Verified HAL result proof across 5 still-capture modes (ASTRO, DEEP SKY, NIGHT VISION, PRO MACRO, DOCUMENT). Verified NIGHT VISION HAL request (`ControlMode=2, SceneMode=5`), DOCUMENT edge mode (`EdgeMode=0` echo on scratch test), and ASTRO preview FPS (~30.0 FPS). Zero code changes in Step 31c6; PR #136 merged into `dev` at `c0541b0`.
+  - **Unit Tests**: 152 unit tests passing total across 24 test classes.
+  - **Device Status**: AGENT-VERIFIED on `emulator-5554` AND physical Redmi Note 13 Pro 5G (`5ceab3e6`). Saved raw evidence in `docs/evidence/31c5/`.
+
 - [x] **Step 31c5: Evidence Correction & Device State Guard**
   - **Correction & Evidence Audit**: Corrected Step 31c4 evidence findings: updated `ModeSettingsHelper.formatModeFeedbackLabel` to format sub-second exposures in milliseconds (e.g., `40 ms exposure`, `500 ms exposure`); updated NIGHT VISION feedback toast in `CameraController.kt` to `"🌙 Night Vision: Night Scene Mode Requested"`; added 3 new unit tests in `ModeSettingsHelperTest.kt` (DEEP SKY range 4000..8000 clamping, sub-second ms label formatting, inverted exposure range fallback for NIGHT VISION). Added Section 15 "Device State Guard" to `GEMINI.md`. Collected raw logcat evidence in `docs/evidence/31c5/` for baseline vs after HAL proof (`baseline_hal.txt`, `after_hal.txt`), NIGHT VISION vs AUTO comparison (`night_vs_auto.txt`), preview FPS measurements (`fps_measurement.txt`), scratch `EDGE_MODE_OFF` echo (`scratch_edge_off.txt`), and Break-It logcat slices (`breakit_1.txt` .. `breakit_12.txt`).
   - **Unit Tests**: 152 unit tests passing total across 24 test classes (+3 new unit tests in `ModeSettingsHelperTest.kt`).

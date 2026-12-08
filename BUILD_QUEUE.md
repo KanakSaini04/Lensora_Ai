@@ -78,7 +78,8 @@
 | 31c2 | Fix unadvertised and wrong still-capture mode settings | None | AGENT-VERIFIED | 5149f4f | 145 tests pass, emulator verified | Removed barcode scene mode override and slow-mo FPS lock |
 | 31c3 | ASTRO exposure fix, honest SLOW-MOTION & HAL result proof | None | AGENT-VERIFIED | ed1c3f4 | 145 tests pass, emulator & Redmi verified | Smooth preview, ISO 3200, SLOW-MOTION SOON badge |
 | 31c4 | ASTRO / DEEP SKY / SLOW-MOTION honesty correction & HAL proof | None | AGENT-VERIFIED | 5e2841c | 150 tests pass, emulator & Redmi HAL proof verified | ISO 3200 clamped, formatModeFeedbackLabel, ControlMode/SceneMode logging |
-| 31c5 | Evidence correction & Device State Guard | None | AGENT-VERIFIED | pending | 152 tests pass, raw evidence saved in docs/evidence/31c5/ | Sub-second ms exposure labels, honest NIGHT VISION toast, Device State Guard |
+| 31c5 | Evidence correction & Device State Guard | None | AGENT-VERIFIED | f360cba | 152 tests pass, raw evidence saved in docs/evidence/31c5/ | Sub-second ms exposure labels, honest NIGHT VISION toast, Device State Guard |
+| 31c6 | Evidence-only correction pass | None | AGENT-VERIFIED | c0541b0 | 152 tests pass, Redmi HAL proof verified | Redmi 5-mode HAL proof, NIGHT VISION ControlMode=2, SceneMode=5, DOCUMENT EdgeMode=0 |
 
 ## DECISIONS
 - 2026-11-18: Initialized master build queue from docs/MASTER_BUILD_PROMPT.md.

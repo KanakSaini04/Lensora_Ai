@@ -8,7 +8,7 @@ If two rules clash, or a rule clashes with my prompt: STOP and ask. Do not choos
 ---
 
 ## 0. Project locks (never change without my explicit OK)
-- App `com.lensora.ai`. Pure Camera2, **zero CameraX**. L0-L4 architecture. 5 tabs. All 27 modes stay (a "SOON" badge is allowed, deleting is not). 100% offline AI.
+- App `com.lensora.ai`. Pure Camera2, **zero CameraX**. L0-L4 architecture. 5 tabs. All 27 modes stay (a "SOON" badge is allowed, deleting is not). Offline-first and free of cost. All AI inference runs on-device. Network is allowed only for free services the owner has approved: GitHub Release model downloads and Google Drive Cloud Vault (free tier). No paid API, no billing account, no API key or secret in the APK or repo, no analytics or ads. Any new network feature needs owner approval.
 - **Design is locked: Obsidian Royal** (Background #0E0E0E, Surface #131313, Royal Blue #2563EB, Cyan #00E5FF, Inter). Existing pills, emoji mode labels and translucent glass overlays stay. The generic palette, "no pills" and "no emoji" ideas from the old rulebook do NOT apply to existing UI. New UI must reuse the existing theme tokens.
 - Test device: Redmi Note 13 Pro 5G (2312DRA50I), Android 16 / HyperOS. Emulator: `Medium_Phone`.
 - **Never remove a feature.**
@@ -31,6 +31,7 @@ If two rules clash, or a rule clashes with my prompt: STOP and ask. Do not choos
 - **Git:** work ONLY on your step branch. You may push your own step branch, open a PR into dev, and merge it into dev yourself only after the section 12 gates pass. Never push to main, never force-push, never reset --hard or rebase, never delete branches other than your own merged step branch. The owner updates main.
 - Before a change touching more than 3 files, or any DB/manifest/navigation/DI/build change: tell me to checkpoint, and give a one-line rollback plan.
 - One task, one purpose. Never mix unrelated changes.
+- **Free-of-cost rule**: Offline-first and free of cost. All AI inference runs on-device. Network is allowed only for free services the owner has approved: GitHub Release model downloads and Google Drive Cloud Vault (free tier). No paid API, no billing account, no API key or secret in the APK or repo, no analytics or ads. Any new network feature needs owner approval.
 
 ## 3. Workflow
 - **One step = one branch from the latest `dev`:** `step-<NN>-<slug>` (`step-62b-...` for corrections). Never rewrite history.
