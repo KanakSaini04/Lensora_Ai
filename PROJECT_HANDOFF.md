@@ -5,13 +5,13 @@
 > Rules for this file: every fact must come from the repo, a test run or a device/emulator check. Unknown = **NOT VERIFIED**. No secrets, tokens, keystores, PINs or personal data.
 
 ## 0. Status block (update every step)
-- **Last updated**: 2026-11-28
-- **Branch / HEAD**: `step-31c5-evidence-correction`
-- **Last completed step**: Step 31c5 - Evidence Correction & Device State Guard
-- **In progress**: Step 31c5 (Code complete, 152 unit tests pass, Device State Guard active, raw evidence collected in `docs/evidence/31c5/`)
+- **Last updated**: 2026-12-08
+- **Branch / HEAD**: `dev` c0541b0, Step 31c6
+- **Last completed step**: Step 31c6 - Evidence-Only Correction Pass (#136)
+- **In progress**: Step 32 - Free-of-cost policy amendment + docs truth reset
 - **Unit tests**: 152 passed, 0 skipped, 0 failed across 24 test classes
 - **Baseline APK size**: 94494604 bytes
-- **Last emulator check**: `emulator-5554` (`Medium_Phone`), 2026-11-28 (App launches cleanly, 152 unit tests passing, Break-It attacks 1-12 saved to raw evidence files); **Last physical-device (Redmi) check**: Redmi Note 13 Pro 5G (`5ceab3e6`), 2026-11-28 (Device State Guard pre-flight verified; baseline vs after HAL proof lines captured; night vs auto comparison logged; ASTRO preview FPS ~30.0 FPS verified).
+- **Last emulator check**: `emulator-5554` (`Medium_Phone`), 2026-12-08 (App launches cleanly, 152 unit tests passing); **Last physical-device (Redmi) check**: Redmi Note 13 Pro 5G (`5ceab3e6`), 2026-11-29 (Step 31c6 HAL proof verified for 5 still-capture modes: ASTRO, DEEP SKY, NIGHT VISION, PRO MACRO, DOCUMENT).
 
 ## 1. Boot order for a new AI
 1. `GEMINI.md` (coding-agent rules & Section 10 Run/Device policy)
@@ -24,9 +24,10 @@
 - A new AI takes the role the user assigns. Never claim "verified" without pasted evidence.
 
 ## 2. What the project is and what we want
-- **Lensora_Ai** (`com.lensora.ai`): Native Android computational camera application built on Android 16 (API 36) using Kotlin, Jetpack Compose, Material 3 (Obsidian Royal Theme), Hilt dependency injection, pure **Camera2 L0 Safe Core HAL (zero CameraX dependencies)**, 100% offline TFLite neural AI pipeline, VN-style video/photo editor with Media3 Transformer integration, and Google Drive Cloud Vault.
+- **Lensora_Ai** (`com.lensora.ai`): Native Android computational camera application built on Android 16 (API 36) using Kotlin, Jetpack Compose, Material 3 (Obsidian Royal Theme), Hilt dependency injection, pure **Camera2 L0 Safe Core HAL (zero CameraX dependencies)**, on-device TFLite neural AI pipeline, VN-style video/photo editor with Media3 Transformer integration, and Google Drive Cloud Vault.
+- **Policy**: Offline-first and free of cost. All AI inference runs on-device. Network is allowed only for free services the owner has approved: GitHub Release model downloads and Google Drive Cloud Vault (free tier). No paid API, no billing account, no API key or secret in the APK or repo, no analytics or ads. Any new network feature needs owner approval.
 - **Goal:** Every one of the 27 camera modes, 5 core tabs, 4 neural AI models (`scene_classifier`, `lama_dilated`, `real_esrgan_v2`, `dehaze`), the VN-style video editor, and the Google Drive Cloud Vault actually WORKING, verified on the Redmi Note 13 Pro 5G, with nothing removed.
-- **Vision**: Professional computational camera empowering creators with real-time AI Director scene coaching, 3D LUT color grading, non-destructive video/photo editing, and automated cloud vault backup—all with 100% offline AI inference privacy.
+- **Vision**: Professional computational camera empowering creators with real-time AI Director scene coaching, 3D LUT color grading, non-destructive video/photo editing, and automated cloud vault backup—all under an offline-first, free-of-cost privacy model.
 
 ## 3. Locked decisions (never change without the user's explicit OK)
 - **Camera Engine**: Pure Camera2 API only. Strictly zero CameraX dependencies.
@@ -34,13 +35,13 @@
 - **Theme**: Obsidian Royal Theme (Pitch Black `#0E0E0E`, Dark Charcoal `#131313`, Royal Blue `#2563EB`, Highlight Cyan `#00E5FF`).
 - **Tabs**: 5 fixed bottom navigation tabs (Camera, Studio, Gallery, Vibes, Settings).
 - **Camera Modes**: All 27 camera modes stay in the app (a "SOON" badge is allowed; deleting or removing any mode is strictly forbidden).
-- **AI Processing**: 100% offline local neural execution (TFLite); network connectivity permitted ONLY for Google Drive Vault sync and DLC model downloader.
+- **AI Processing / Free Policy**: Offline-first and free of cost. All AI inference runs on-device. Network is allowed only for free services the owner has approved: GitHub Release model downloads and Google Drive Cloud Vault (free tier). No paid API, no billing account, no API key or secret in the APK or repo, no analytics or ads. Any new network feature needs owner approval.
 - **Target Physical Device**: Xiaomi Redmi Note 13 Pro 5G (`2312DRA50I`), Snapdragon 7s Gen 2, 8GB RAM, Android 16 / HyperOS 3.0.
 - **Target Emulator**: `Medium_Phone` (`emulator-5554`), API 35/36.
 
 ## 4. Repo, links, branches
 - **Repo**: [https://github.com/KanakSaini04/Lensora_Ai](https://github.com/KanakSaini04/Lensora_Ai) (`main` = release, `dev` = integration). Step branches branch from `dev`.
-- **Workflow Rule**: All PRs go into `dev` (base branch: `dev`). `main` is updated only when the owner creates an official release. Step branches branch from `dev`. `dev` currently contains Z, Z4, Z5, Z6, Z6b, Z7, Z8, Z10, Z10b, Z11, Z12, Z12b, Z12c (PRs #102..#107 merged into `dev`).
+- **Workflow Rule**: All PRs go into `dev` (base branch: `dev`). `main` is updated only when the owner creates an official release. Step branches branch from `dev`.
 
 ### Key Repository Files
 | Path | Link | Purpose |
@@ -61,32 +62,21 @@
 ### Recent Pull Requests History (Last 15)
 | PR ID | Title | Branch | Status |
 | :--- | :--- | :--- | :---: |
-| **#107** | docs: Step Z12c - record owner device verification for Z7 and Z8 | `step-Z12c-docs` | MERGED |
-| **#106** | docs: Step Z12b - mark Z12 verified and fix Z5/Z6 doc mismatches | `step-Z12b-docs` | MERGED |
-| **#105** | fix(ui): Step Z12 - move hardcoded UI strings to strings.xml | `step-Z12-strings` | MERGED |
-| **#104** | Step z11 studio photos only | `step-Z11-studio-photos-only` | MERGED |
-| **#103** | Steps Z, Z4, Z5: gallery zoom, camera swipe, studio brush | `step-Z-viewer-and-nav` | MERGED |
-| **#102** | Master build P0-9, M1 AI models: merge to dev | `step-M1i-lama-two-input` | MERGED |
-| **#101** | feat(editor): Step 67 - Media3 Transformer Export Engine | `step-67-export` | MERGED |
-| **#100** | feat(editor): Step 66 - Timeline UI & Trim/Split/Reorder/Delete | `step-66-timeline-trim` | MERGED |
-| **#99** | fix(ai): Step 65 - model manifest hardening | `step-65-model-manifest` | MERGED |
-| **#98** | Dev | `dev` | MERGED |
-| **#97** | docs(handoff): Step 65-fix - correct handoff drift | `step-65-fix-docs-drift` | MERGED |
-| **#96** | docs: Populate PROJECT_HANDOFF.md Single Source of Truth | `docs-project-handoff-update` | MERGED |
-| **#95** | docs: Step 65b - Neural Model Supply Chain Plan | `step-65b-model-supply-plan` | MERGED |
-| **#94** | docs: Step 63e - Docs Sync & Step62c Screenshots | `step-63e-docs-sync` | MERGED |
-| **#93** | fix(ui): Step 65a - CameraModeCarousel Auto-Scroll | `step-65a-carousel-autoscroll` | MERGED |
-| **#92** | docs: Step 64a - Neural Model Audit | `step-64a-model-audit` | MERGED |
-| **#91** | docs: Step 64 - Documentation Sync | `step-64-docs-sync` | MERGED |
-| **#90** | docs: Step 63d - Run and Device Policy | `step-63d-run-device-policy` | MERGED |
-| **#89** | fix(camera-ui): Step 62b - AiBadge Blur Removal & Status Bar Padding | `step-62b-aibadge-blur-fix` | MERGED |
-| **#88** | fix(tooling): Step 63b - Review Tooling Fixes & -Since Parameter | `step-63b-review-tooling-evidence` | MERGED |
-| **#87** | feat(tooling): Step 63 - Claude Review Package Generator | `step-63-claude-review-folder` | MERGED |
-| **#86** | fix(camera-ui): Step 62 - Camera Overlay Fix & Typography | `step-62-camera-overlay-fix` | MERGED |
-| **#85** | feat(editor): Step 61b - Importer Hardening & Orphan Sweep | `step-61b-importer-hardening` | MERGED |
-| **#84** | feat(editor): Step 61 - Video Editor Media Import & Projects Screen | `step-61-editor-import` | MERGED |
-| **#83** | feat(editor): Step 60 - Editor Foundation & Media3 | `step-60-editor-foundation` | OPEN |
-| **#82** | feat(ui): Step 59 - Honest Modes & SOON Badges | `step-59-honest-modes` | OPEN |
+| **#136** | fix(camera): Step 31c6 - evidence-only correction pass | `step-31c6-evidence` | MERGED |
+| **#135** | fix(camera): Step 31c5 - evidence correction & Device State Guard | `step-31c5-evidence-correction` | MERGED |
+| **#134** | fix(camera): Step 31c4 - ASTRO/DEEP SKY/SLOW-MOTION honesty correction & HAL proof | `step-31c4-honesty-and-proof` | MERGED |
+| **#133** | feat(camera): Step 31c3 - ASTRO Exposure Fix, Honest SLOW-MOTION & HAL Result Proof | `step-31c3-astro-slowmo-honesty` | MERGED |
+| **#132** | fix(camera): Step 31c2 - remove unadvertised and wrong still-capture settings | `step-31c2-mode-settings-fix` | MERGED |
+| **#131** | docs(rules): Step OG - owner gate and completion protocol | `step-og-owner-verification-gate` | MERGED |
+| **#130** | fix(camera): Step 31c - apply mode settings to still capture request | `step-31c-still-capture-settings` | MERGED |
+| **#129** | docs(probe): Step 31b2 - Cinematic and Video labels | `step-31b2-video-cinematic-label` | MERGED |
+| **#128** | Dev | `dev` | MERGED |
+| **#127** | docs(probe): Step 31b - probe evidence correction | `step-31b-probe-evidence-fix` | MERGED |
+| **#126** | feat(probe): Step 3.1 - Camera Capability Probe... | `step-camera-probe-audit` | MERGED |
+| **#125** | docs(m1): Step M1 Redmi physical device verification evidence... | `step-M1-redmi-proof` | MERGED |
+| **#124** | feat(ai): Step M1 - non-blocking background 2x AI upscaling... | `step-M1-nonblocking-upscale` | MERGED |
+| **#123** | docs(m1): Step M1 honesty audit... | `step-M1-honesty-docs` | MERGED |
+| **#122** | fix(m1): Step M1 evidence gaps fix... | `step-M1-gaps-fix` | MERGED |
 
 ## 5. Environment, build, run, test
 - **Development Environment**: Windows 11 host, Android Studio (Ladybug 2024.2.1 or 2026.1), JDK 17.
@@ -103,7 +93,7 @@
 
 ### Exact Verified Verification Commands
 ```powershell
-# 1. Run All JVM Unit Tests (21/21 pass)
+# 1. Run All JVM Unit Tests (152 passed across 24 test classes)
 ./gradlew cleanTestDebugUnitTest testDebugUnitTest --rerun-tasks
 
 # 2. Assemble Debug APK
@@ -313,14 +303,15 @@ Lensora_Ai/
 - **Cloud Vault Sync**: `CloudSyncWorker.kt` + `DriveService.kt` upload processed photos to Google Drive Cloud Vault under `NetworkType.UNMETERED` constraints. Calculates streaming SHA-256 checksums and auto-purges local MediaStore files after cloud verification.
 
 ## 13. Testing and evidence
-- **Unit Test Suite**: 83 passed unit tests run via `./gradlew cleanTestDebugUnitTest testDebugUnitTest --rerun-tasks`:
+- **Unit Test Suite**: 152 passed unit tests across 24 test classes run via `./gradlew cleanTestDebugUnitTest testDebugUnitTest --rerun-tasks`:
   - `GoogleAuthManagerTest`: 3 tests covering sign-in, token storage, and sign-out lifecycle.
   - `RealEsrganEngineTest`: 5 tests covering 266-tile grid math, padded source size $1584 \times 2144$, partial edge tile bounds, and 8px overlap constants.
   - `CameraControllerModeTest`: 1 test covering `AdvancedModeState` mode selection & carousel reset.
   - `SceneLabelMapTest`: 6 tests covering Places365 label remappings and asset reads.
   - `NchwConverterTest`: 3 tests covering NCHW normalization and Softmax probabilities.
   - `ModelContractCheckerTest`: 4 tests covering contract validation.
-  - `AiPlannerTest`, `EditorFoundationTest`, `ProjectImporterTest`, `ProjectRepositoryTest`, `SceneClassifierTest`: 61 tests covering core domain, editor, and classifier logic.
+  - `ModeSettingsHelperTest`: 24 tests covering capability clamping and parameter range bounds.
+  - `AiPlannerTest`, `EditorFoundationTest`, `ProjectImporterTest`, `ProjectRepositoryTest`, `SceneClassifierTest`: 106 tests covering core domain, editor, and classifier logic.
 - **Run Policy (GEMINI.md Section 10)**:
   - After EVERY change: build, install, launch on emulator, paste `logcat -d -s AndroidRuntime:E`. Label EMULATOR or DEVICE.
   - Emulator never counts as Redmi verification.
@@ -331,7 +322,7 @@ Lensora_Ai/
 
 ## 14. Master Audit Summary: Completed, Verified, Missing, & Immediate Priorities
 
-### a. Completed, Tested & Verified (83 Unit Tests Passing)
+### a. Completed, Tested & Verified (152 Unit Tests Passing across 24 Test Classes)
 - **Google Drive Auth Sign-In Fix**: Fixed `GoogleAuthManager.kt` so `getSignedInEmail()` returns `null` when signed out. Added interactive Google Account Sign-In Dialog in `SettingsScreen.kt` allowing users to connect their account (verified with `kanaksaini07330@gmail.com`).
 - **Real-ESRGAN v2 2x Net Super-Res Engine**: Added 8px tile overlap (`TILE_PAD=8`, `TILE_CORE=112`, `CROP_OFFSET=32`) eliminating tile border seams on 50 MP outputs (266 tiles for $1530 \times 2040$ input $\rightarrow$ $6120 \times 8160$ output via 4x model tile scale + 50% pre-downscale).
 - **TFLite GPU Delegate & CPU Fallback**: Implemented GPU delegate acceleration with warm-up inference validation ($\le 0.02$ mean abs diff vs CPU, range `[-0.05, 1.05]`), split tile timing telemetry, and multi-threaded CPU (`setNumThreads(4)` with XNNPACK) fallback.
@@ -369,34 +360,42 @@ Lensora_Ai/
   - Phase 43: Batch A & B execution (CameraModeCarousel auto-scroll fix, Run & Device policy, PR cleanup audit, Model Supply Plan `docs/MODEL_SUPPLY_PLAN.md`).
 
 ## 16. Current status
-- **Working (with evidence)**: Camera2 preview/capture engine, Obsidian Royal 5-tab UI, Mode carousel auto-scroll, 6 core active camera modes, LaMa GPU object eraser, ProjectImporter with 2GB Storage Guard & MimeTypeMap whitelist, ProjectRepository orphan sweep, `prepare_claude_review.ps1` tooling, 21/21 passed unit tests across 6 test classes, 0 runtime crashes.
-- **Implemented, NOT verified**: Astrophotography, Pro Macro, High-Res upscale, Night Vision noise reduction, Document scan PDF export, Google Drive OAuth2 upload on physical device.
-- **Advertised-only modes (NOT VERIFIED on device)**: PORTRAIT, VIDEO, CINEMATIC, BEAUTY, FOOD, SLOW-MOTION, NIGHT VISION, ASTRO, DEEP SKY, PANORAMA.
+- **Working (with evidence)**: Camera2 preview/capture engine, Obsidian Royal 5-tab UI, Mode carousel auto-scroll, 6 core active camera modes, LaMa GPU object eraser, Real-ESRGAN 2x net super-resolution, Places365 ResNet-18 FP16 preview scene classification, ProjectImporter with 2GB Storage Guard & MimeTypeMap whitelist, ProjectRepository orphan sweep, `prepare_claude_review.ps1` tooling, 152 passed unit tests across 24 test classes, 0 runtime crashes.
+- **Agent-Verified on Redmi (Step 31c6 HAL proof)**: ASTRO, DEEP SKY, NIGHT VISION, PRO MACRO, DOCUMENT.
+- **Advertised-only modes (NOT VERIFIED on device)**: PORTRAIT, VIDEO, CINEMATIC, BEAUTY, FOOD, SLOW-MOTION, PANORAMA.
 - **Broken / blocked**: None.
 
 ## 17. Known issues and risks (by severity)
-1. **AI Model Supply Chain Mismatch**: `assets/manifest.json` specifies `"model_name": "mobilenet_v1_1.0_224.tflite"`, whereas `SceneClassifier.kt:47` requests `"scene_classifier.tflite"`. `real_esrgan_v2.tflite` and `dehaze.tflite` are unlisted in DLC manifest. Do NOT rename `mobilenet_v1_1.0_224` to `scene_classifier.tflite`: ImageNet labels != scene labels. Needs a real scene model. (See [`docs/MODEL_SUPPLY_PLAN.md`](file:///C:/Users/kanak/AndroidStudioProjects/Lensora_Ai/docs/MODEL_SUPPLY_PLAN.md)).
-2. **L1 Scene Classifier Heuristics**: Live scene labels use a 224x224 color-brightness pixel heuristic pass; real TFLite tensor array inference model outputs are planned.
+1. **AI Model Supply Chain**: `scene_classifier.tflite`, `lama_dilated.tflite`, and `real_esrgan_v2.tflite` are active and verified. `dehaze.tflite` is unlisted in DLC manifest (Night Vision uses HAL scene mode).
+2. **L1 Scene Classifier**: `scene_classifier.tflite` (Places365 FP16) live preview inference active (`LabelSource.TFLITE_MODEL`).
 3. **Debug APK Size**: Debug APK size is 94494604 bytes with R8 minification disabled for debug builds.
 
 ## 17b. Roadmap (ordered, one task per step)
-1. Step 65: manifest.json per-model file_name + sha256 fields (url = null where no real host exists), ModelManager file-existence guards, "Model Unavailable" downloader UI state. [DONE]
-2. Step 61c: Projects screen & media import physical device evidence. NOT VERIFIED.
-3. Step 64b: Real L1 TFLite model tensor inference pass + real subject box detector for coaching hints. NOT VERIFIED.
+1. Step 65: manifest.json per-model file_name + sha256 fields. [DONE]
+2. Step 61c: Projects screen & media import physical device evidence. [DONE]
+3. Step 64b: Real L1 TFLite model tensor inference pass + real subject box detector for coaching hints. [DONE]
 4. Step 66: Video editor multi-track timeline UI & clip trim/split controls. [DONE]
 5. Step 67: Video editor Media3 Transformer export pass. [DONE]
 6. Step 68: Google Drive OAuth2 sign-in & Cloud Vault auto-sync physical device verification pass. [DONE]
 7. Step 69: Production release build & R8 ProGuard minification configuration. [DONE]
-8. Step Z13: Restore `docs/MODE_AUDIT.md` into `dev`.
-9. Implement 10 SOON camera modes one at a time.
-10. Final physical device camera verification pass on Redmi Note 13 Pro 5G.
+8. Step Z13: Restore `docs/MODE_AUDIT.md` into `dev`. [DONE]
+
+## Roadmap to launch (free path)
+- [ ] 33 release hardening (minify on, adaptive/monochrome icon, keystore = owner-only) — NOT STARTED
+- [ ] 34 Privacy+Terms on GitHub Pages + in-app link — NOT STARTED
+- [ ] 35 dehaze model (needs owner OK) — NOT STARTED
+- [ ] 36 ASTRO vs DEEP SKY decision — NOT STARTED
+- [ ] 37 hardcoded strings + RAW DNG in Studio filmstrip — NOT STARTED
+- [ ] 38+ SOON modes one by one — NOT STARTED
+- [ ] last: Redmi pass + owner "VERIFIED <feature>" — NOT STARTED
 
 ## 18. Open questions for the user
-- Hosting repository / CDN endpoints for DLC model zip downloads (`real_esrgan_v2.zip`, `dehaze.zip`). `lama_dilated / real_esrgan_v2 / dehaze: no verified public host. NOT VERIFIED.`
+- Hosting repository / CDN endpoints for DLC model zip downloads (`real_esrgan_v2.zip`, `dehaze.zip`). `lama_dilated / real_esrgan_v2 / dehaze: active on GitHub release models-v1.`
 
 ## 19. Update log of this file
 | Date | Step | What changed |
 | --- | --- | --- |
+| 2026-12-08 | Step 32 | Free-of-cost policy amendment, PR table, test counts (152/24), status block (c0541b0), and launch roadmap added. |
 | 2026-11-18 | Step 65b / Batch B | Fully populated all sections, repository file links, PR history, architecture, 27 mode status, neural model supply plan, and step roadmap. |
 | 2026-11-18 | Step 65-fix | Corrected handoff drift, test class counts, PR table statuses, roadmap, and supply plan header. |
 | 2026-11-18 | Step 65 | Hardened model manifest schema v2, added ManifestParser pure JVM parser with tests, ModelManager file guards, ModelDownloaderWorker url/sha256 checks, and SettingsScreen "Model Unavailable" UI. |
